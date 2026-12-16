@@ -395,9 +395,10 @@ extensions are per version; that release candidates are not on crates.io; GlareD
 4. Base on `datafusion-cli` as a library?
 5. Repository name.
 6. For Phase 3: API key, OAuth token or workload identity federation?
-7. Move a prototype of the FFI extension loader forward to right after Phase 2? It is listed
-   under "Later" in the brief, but it is the shortest path to FFI PRs (section 10, items 2, 6
-   and 7).
+7. ~~Move a prototype of the FFI extension loader forward to right after Phase 2?~~
+   **Decided 2026-12-16: yes.** The prototype comes right after Phase 2 (section 14). It was
+   listed under "Later" in the brief, but it is the shortest path to FFI PRs (section 10,
+   items 2, 6 and 7).
 
 ## 14. Proposed next step
 
@@ -416,8 +417,8 @@ PRs to integration crates are submitted by a person, see section 8, item 3):
 |---|---|
 | 1. Compatibility matrix | Which integration crate to send a DataFusion bump PR to first, and when. |
 | 2. Workspace, tests, DuckDB benchmark | Reproducers for join ordering (#17718, #18249), statistics from table formats (section 10, item 8) and hash join spilling (#24768). |
+| 2b. FFI extension loader prototype (moved up, decided 2026-12-16) | Section 10, items 2, 6 and 7, with the loader as the test case. |
 | 3. AI bump loop | Bump branches for integration crates; gaps in the upgrade guide found while migrating, as documentation PRs to DataFusion. |
 | 4. Release | Little directly. |
-| Later: FFI extension loader | Section 10, items 2, 6 and 7, with the loader as the test case. |
 
 Items 1 and 5 of section 10 do not depend on any phase and can start now as separate tasks.

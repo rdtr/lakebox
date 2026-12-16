@@ -9,8 +9,16 @@ at tag `56.0.0` and `main` at `a92665526`.
 
 ## 1. Summary
 
+**Purpose.** The repository's first job is to produce upstream work, as the brief says: "this
+repo should feed it, not replace it". The distribution is the testbed where gaps in
+datafusion-ffi, statistics, join ordering and spilling show up with a reproducer and numbers,
+and those become DataFusion PRs (section 10). End-user demand for the binary is secondary and
+was not measured. Each phase below is judged by the upstream work it yields (section 14).
+
 1. **Recommendation: a new repository, not a contribution to dft.** dft is alive but is moving
-   away from bundling table formats. It is not "clearly better", so I did not stop here.
+   away from bundling table formats. It is not "clearly better", so I did not stop here. A
+   testbed also needs room for experimental builds against upstream branches and for
+   benchmarks, which a shared end-user tool would not take.
 2. **The brief's thesis needs one correction.** The lag is not mainly in the distribution's own
    code. It is in the integration crates. Thirteen days after DataFusion 56, one table format of
    six has a 56 release. With "no fork, no `[patch]`", an agent that bumps this repo quickly
@@ -265,6 +273,17 @@ brief describes is real.
 6. **Runtime extensions are not "the main differentiator from dft" yet.** FFI gives no relief
    from version alignment (section 5). Treat INSTALL / LOAD as a packaging feature for the
    later phase and as a source of upstream work, not as the answer to the maintenance problem.
+7. **Add a comparison benchmark against DuckDB to Phase 2.** The brief asks where the distro
+   can serve as a testbed for #17718, #18249 and #24768 but plans no measurement. Run TPC-H,
+   TPC-DS and ClickBench queries over the same data as Iceberg, Delta and DuckLake tables, in
+   this binary and in DuckDB, on a fixed machine, and publish the results with the matrix.
+   - Queries where DataFusion loses on multi-join plans are cases for join ordering (#17718,
+     #18249) and for statistics from table formats (section 10, item 8).
+   - Queries that fail or slow down under a memory limit are cases for the spilling hash join
+     (#24768).
+   - Queries where it wins are material for the README and for upstream discussions.
+   The point is not a ranking: each lost query is a reproducer to attach to an upstream issue
+   or PR. Where DataFusion stands against DuckDB today is not measured here [A].
 
 ## 9. Phase 3 questions from df-hub
 
@@ -376,6 +395,9 @@ extensions are per version; that release candidates are not on crates.io; GlareD
 4. Base on `datafusion-cli` as a library?
 5. Repository name.
 6. For Phase 3: API key, OAuth token or workload identity federation?
+7. Move a prototype of the FFI extension loader forward to right after Phase 2? It is listed
+   under "Later" in the brief, but it is the shortest path to FFI PRs (section 10, items 2, 6
+   and 7).
 
 ## 14. Proposed next step
 
@@ -386,3 +408,16 @@ Phase 1 as written in the brief, with two additions that come out of this resear
 - The script is the one used for section 4, cleaned up. Python with the standard library only:
   it needs HTTP and JSON, runs in seconds on a runner without a Rust build, and has no
   dependencies to bump.
+
+What each phase should yield upstream ("section 10" items are DataFusion PR candidates; bump
+PRs to integration crates are submitted by a person, see section 8, item 3):
+
+| Phase | Upstream work it yields |
+|---|---|
+| 1. Compatibility matrix | Which integration crate to send a DataFusion bump PR to first, and when. |
+| 2. Workspace, tests, DuckDB benchmark | Reproducers for join ordering (#17718, #18249), statistics from table formats (section 10, item 8) and hash join spilling (#24768). |
+| 3. AI bump loop | Bump branches for integration crates; gaps in the upgrade guide found while migrating, as documentation PRs to DataFusion. |
+| 4. Release | Little directly. |
+| Later: FFI extension loader | Section 10, items 2, 6 and 7, with the loader as the test case. |
+
+Items 1 and 5 of section 10 do not depend on any phase and can start now as separate tasks.

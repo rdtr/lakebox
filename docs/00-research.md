@@ -1,3 +1,19 @@
+<!--
+Copyright 2026 The lakebox Authors
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+
 # Phase 0: research and decision memo
 
 Date: 2026-12-07. Latest DataFusion on crates.io: 56.0.0 (published 2026-11-24).
@@ -368,7 +384,25 @@ Item 1 and item 5 are the two that could start now.
 
 ## 11. Repository name
 
-Not decided. Three proposals (crates.io name free as of today for each [V]):
+**Decided 2026-12-16: `lakebox`, at `github.com/rdtr/lakebox` (public).** The project may
+later be proposed to datafusion-contrib or to Apache DataFusion, so it is set up for that from
+the start:
+
+- License Apache-2.0 (`LICENSE`). Every file carries the Apache-2.0 header, in the plain
+  form ("Copyright 2026 The lakebox Authors"), not the ASF form ("Licensed to the Apache
+  Software Foundation"), which is only for code the ASF holds. The header changes on a
+  donation.
+- Only Apache-compatible dependencies (ASF Category A, such as Apache-2.0, MIT, BSD; no
+  Category X, such as GPL, LGPL, SSPL). The direct candidates were checked today:
+  `deltalake`, `iceberg-datafusion`, `datafusion-ducklake`, `paimon-datafusion`,
+  `lance-datafusion`, `datafusion-cli` and `datafusion-ffi` are Apache-2.0; `duckdb` (used by
+  DuckLake's DuckDB backend) is MIT [V: crates.io API]. Transitive dependencies and the C++
+  code bundled by `duckdb` are not checked [A]; Phase 2 adds a `cargo deny` license check
+  to CI.
+- The README says that lakebox is unofficial and not an Apache project, and that
+  "DataFusion" is a trademark of the ASF.
+
+The proposals were (crates.io name free as of 2026-12-07 for each [V]):
 
 - `datafusion-distro`: says what it is; matches the `datafusion-*` naming of the ecosystem.
   "DataFusion" is an ASF mark, so the README must state that this is not an Apache project.
@@ -393,7 +427,7 @@ extensions are per version; that release candidates are not on crates.io; GlareD
 2. Two release lines (`full` and `edge`), or one?
 3. First set of integrations: Delta, Iceberg, DuckLake, as proposed, or all six from the start?
 4. Base on `datafusion-cli` as a library?
-5. Repository name.
+5. ~~Repository name.~~ **Decided 2026-12-16: `lakebox`** (section 11).
 6. For Phase 3: API key, OAuth token or workload identity federation?
 7. ~~Move a prototype of the FFI extension loader forward to right after Phase 2?~~
    **Decided 2026-12-16: yes.** The prototype comes right after Phase 2 (section 14). It was

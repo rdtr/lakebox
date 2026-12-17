@@ -1,0 +1,53 @@
+{
+  "integrations": [
+    {
+      "key": "delta",
+      "name": "Delta Lake",
+      "crate": "deltalake-core",
+      "in_build": true,
+      "upstream": {"repo": "delta-io/delta-rs", "branch": "main", "manifests": ["Cargo.toml"]}
+    },
+    {
+      "key": "iceberg",
+      "name": "Apache Iceberg",
+      "crate": "iceberg-datafusion",
+      "in_build": true,
+      "upstream": {"repo": "apache/datafusion-iceberg", "branch": "main", "manifests": ["Cargo.toml"]}
+    },
+    {
+      "key": "ducklake",
+      "name": "DuckLake",
+      "crate": "datafusion-ducklake",
+      "in_build": true,
+      "upstream": {"repo": "datafusion-contrib/datafusion-ducklake", "branch": "main", "manifests": ["Cargo.toml"]}
+    },
+    {
+      "key": "paimon",
+      "name": "Apache Paimon",
+      "crate": "paimon-datafusion",
+      "in_build": false,
+      "upstream": {"repo": "apache/paimon-rust", "branch": "main", "manifests": ["Cargo.toml"]}
+    },
+    {
+      "key": "lance",
+      "name": "Lance",
+      "crate": "lance-datafusion",
+      "in_build": false,
+      "upstream": {"repo": "lance-format/lance", "branch": "main", "manifests": ["Cargo.toml"]}
+    },
+    {
+      "key": "hudi",
+      "name": "Apache Hudi",
+      "crate": "hudi-datafusion",
+      "in_build": false,
+      "upstream": {"repo": "apache/hudi-rs", "branch": "main", "manifests": ["Cargo.toml"]}
+    },
+    {
+      "key": "table-providers",
+      "name": "datafusion-table-providers",
+      "crate": "datafusion-table-providers",
+      "in_build": false,
+      "upstream": {"repo": "datafusion-contrib/datafusion-table-providers", "branch": "main", "manifests": ["Cargo.toml"]}
+    }
+  ]
+}

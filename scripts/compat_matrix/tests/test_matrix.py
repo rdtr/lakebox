@@ -103,7 +103,9 @@ class MatrixTest(unittest.TestCase):
         self.assertEqual(m["summary"]["newest_common_major_with_preview"], 56)
         on_disk = json.loads(self.json.read_text())
         self.assertEqual(on_disk, m)
-        self.assertTrue(self.md.read_text().startswith("<!-- Generated"))
+        md = self.md.read_text()
+        self.assertTrue(md.startswith("<!--\nCopyright 2026 The lakebox Authors"))
+        self.assertIn("<!-- Generated", md)
 
     def test_target_states(self):
         _, _, m = self.run_once()
@@ -152,7 +154,7 @@ class MatrixTest(unittest.TestCase):
         changed, events, _ = self.run_once()
         self.assertTrue(changed)
         self.assertEqual(events, [])
-        self.assertTrue(self.md.read_text().startswith("<!-- Generated"))
+        self.assertIn("<!-- Generated", self.md.read_text())
 
     def test_upstream_commit_alone_keeps_the_pin(self):
         self.run_once()

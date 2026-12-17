@@ -99,3 +99,41 @@ Add an entry to `integrations.json`: `key`, `name`, `crate`, `in_build`, and `up
 `repo`, `branch` and the `manifests` to search for the `datafusion` declaration (first match
 wins; `workspace = true` sends the search to the next file). JSON files carry no license
 header, since JSON has no comments.
+
+## The workflow
+
+`.github/workflows/detect.yml` runs daily at 04:17 UTC and by hand (`workflow_dispatch`, with
+`dry_run` and `refresh_pins`). It runs the tests, regenerates the matrix, commits it to the
+default branch if it changed, and runs `bump.yml` with `target_version` and `reason` inputs if
+a bump is requested. Until `bump.yml` exists (Phase 3) the dispatch is skipped with a warning;
+the event stays in the commit message and the job summary, and the first bump after Phase 3 is
+started by hand. A manual run on another branch, or a dry run, commits and dispatches nothing.
+
+GitHub facts this relies on, checked in
+[GitHub's docs](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow)
+on 2026-12-17: a `workflow_dispatch` sent with `GITHUB_TOKEN` always creates a run, and a push
+made with `GITHUB_TOKEN` does not start other workflows, so the matrix commit triggers nothing.
+
+## What was verified, and what was not
+
+Verified:
+
+- Unit tests with a fake crates.io and GitHub (`tests/`): requirement matching, manifest
+  forms, every status, lag, "skipped" and "before the first release", unchanged output, sticky
+  and refreshed pins, DataFusion major, minor and patch, catch-up of an in-build and of a
+  tracked-only integration, yanked releases, an upstream branch on an unreleased or git
+  DataFusion, a failed request, a dry run, pagination.
+- Live runs against crates.io and GitHub on 2026-12-17: the numbers match the Phase 0 memo, and
+  a second run gives byte-identical files.
+- The workflow's shell steps, run locally with simulated inputs: dry run, other branch,
+  dispatch guard with and without `bump.yml`, quoting of hostile text in the reason, commit and
+  rebase onto a concurrent push against a local bare repository.
+
+Not verified:
+
+- The workflow has not run on GitHub: the repository is not pushed yet. `actionlint` was not
+  run.
+- That the workflow-level `permissions` grant `contents: write` and `actions: write` when the
+  repository's default token permission is read-only [assumed]. A branch rule that requires
+  pull requests on the default branch would block the matrix commit.
+- That `bump.yml`'s inputs will be `target_version` and `reason`: Phase 3 must define them.

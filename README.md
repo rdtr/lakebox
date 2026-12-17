@@ -26,8 +26,10 @@ DataFusion are trademarks of the Apache Software Foundation.
 
 ## Status
 
-Planning. See [docs/00-research.md](docs/00-research.md) for the research and decision memo.
-There is no code yet.
+Phase 1: the [compatibility matrix](docs/compat-matrix.md) shows which DataFusion major each
+integration supports, regenerated daily by `.github/workflows/detect.yml`
+(see [scripts/compat_matrix](scripts/compat_matrix/README.md)). There is no binary yet.
+[docs/00-research.md](docs/00-research.md) is the research and decision memo.
 
 ## License
 

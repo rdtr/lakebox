@@ -1,0 +1,720 @@
+{
+  "datafusion": {
+    "dependencies": {
+      "arrow": "^60.1.0",
+      "object_store": "^0.14.2",
+      "parquet": "^60.1.0",
+      "sqlparser": "^0.63.0"
+    },
+    "latest": "56.0.0",
+    "latest_published": "2026-11-24",
+    "majors": {
+      "47": {
+        "first": "47.0.0",
+        "first_published": "2025-04-20",
+        "latest": "47.0.0"
+      },
+      "48": {
+        "first": "48.0.0",
+        "first_published": "2025-06-11",
+        "latest": "48.0.1"
+      },
+      "49": {
+        "first": "49.0.0",
+        "first_published": "2025-07-27",
+        "latest": "49.0.2"
+      },
+      "50": {
+        "first": "50.0.0",
+        "first_published": "2025-09-16",
+        "latest": "50.3.0"
+      },
+      "51": {
+        "first": "51.0.0",
+        "first_published": "2025-11-19",
+        "latest": "51.0.0"
+      },
+      "52": {
+        "first": "52.0.0",
+        "first_published": "2026-01-12",
+        "latest": "52.5.0"
+      },
+      "53": {
+        "first": "53.0.0",
+        "first_published": "2026-03-23",
+        "latest": "53.1.0"
+      },
+      "54": {
+        "first": "54.0.0",
+        "first_published": "2026-06-08",
+        "latest": "54.2.0"
+      },
+      "55": {
+        "first": "55.0.0",
+        "first_published": "2026-08-18",
+        "latest": "55.3.0"
+      },
+      "56": {
+        "first": "56.0.0",
+        "first_published": "2026-11-24",
+        "latest": "56.0.0"
+      }
+    },
+    "target_major": 56
+  },
+  "integrations": {
+    "delta": {
+      "crate": "deltalake-core",
+      "in_build": true,
+      "latest_release": {
+        "datafusion_majors": [
+          55
+        ],
+        "datafusion_req": "^55",
+        "datafusion_via": "datafusion",
+        "published": "2026-11-27",
+        "version": "1.1.5"
+      },
+      "majors": {
+        "47": {
+          "first": "0.26.0",
+          "first_published": "2025-05-01",
+          "lag_days": 11,
+          "latest": "0.26.2",
+          "status": "released"
+        },
+        "48": {
+          "first": "0.27.0",
+          "first_published": "2025-07-12",
+          "lag_days": 31,
+          "latest": "0.27.0",
+          "status": "released"
+        },
+        "49": {
+          "first": "0.28.0",
+          "first_published": "2025-08-27",
+          "lag_days": 31,
+          "latest": "0.28.1",
+          "status": "released"
+        },
+        "50": {
+          "first": "0.29.0",
+          "first_published": "2025-10-10",
+          "lag_days": 24,
+          "latest": "0.29.4",
+          "status": "released"
+        },
+        "51": {
+          "first": "0.30.0",
+          "first_published": "2025-12-31",
+          "lag_days": 42,
+          "latest": "0.30.2",
+          "status": "released"
+        },
+        "52": {
+          "first": "0.31.0",
+          "first_published": "2026-02-18",
+          "lag_days": 37,
+          "latest": "0.31.1",
+          "status": "released"
+        },
+        "53": {
+          "first": "0.32.1",
+          "first_published": "2026-04-28",
+          "lag_days": 36,
+          "latest": "0.32.4",
+          "status": "released"
+        },
+        "54": {
+          "status": "skipped"
+        },
+        "55": {
+          "first": "1.0.0",
+          "first_published": "2026-09-21",
+          "lag_days": 34,
+          "latest": "1.1.5",
+          "status": "released"
+        },
+        "56": {
+          "status": "none"
+        }
+      },
+      "name": "Delta Lake",
+      "target": {
+        "repository": "https://github.com/delta-io/delta-rs",
+        "rev": "b95c07578cd8cb0f1fe071c4e9df9d41774c8c88",
+        "source": "git",
+        "status": "preview"
+      },
+      "upstream": {
+        "branch": "main",
+        "commit": "b95c07578cd8cb0f1fe071c4e9df9d41774c8c88",
+        "commit_date": "2026-12-16",
+        "datafusion": {
+          "manifest": "Cargo.toml",
+          "req": "56.0",
+          "source": "registry",
+          "table": "workspace.dependencies"
+        },
+        "datafusion_majors": [
+          56
+        ],
+        "repo": "delta-io/delta-rs"
+      }
+    },
+    "ducklake": {
+      "crate": "datafusion-ducklake",
+      "in_build": true,
+      "latest_release": {
+        "datafusion_majors": [
+          56
+        ],
+        "datafusion_req": "^56",
+        "datafusion_via": "datafusion",
+        "published": "2026-12-03",
+        "version": "0.10.0"
+      },
+      "majors": {
+        "47": {
+          "status": "before-first-release"
+        },
+        "48": {
+          "status": "before-first-release"
+        },
+        "49": {
+          "status": "before-first-release"
+        },
+        "50": {
+          "first": "0.0.1",
+          "first_published": "2025-10-24",
+          "lag_days": 38,
+          "latest": "0.0.5",
+          "status": "released"
+        },
+        "51": {
+          "first": "0.0.6",
+          "first_published": "2026-02-13",
+          "lag_days": 86,
+          "latest": "0.0.7",
+          "status": "released"
+        },
+        "52": {
+          "first": "0.1.0",
+          "first_published": "2026-03-11",
+          "lag_days": 58,
+          "latest": "0.1.2",
+          "status": "released"
+        },
+        "53": {
+          "first": "0.2.0",
+          "first_published": "2026-04-22",
+          "lag_days": 30,
+          "latest": "0.3.1",
+          "status": "released"
+        },
+        "54": {
+          "first": "0.4.0",
+          "first_published": "2026-07-08",
+          "lag_days": 30,
+          "latest": "0.7.0",
+          "status": "released"
+        },
+        "55": {
+          "first": "0.8.0",
+          "first_published": "2026-09-16",
+          "lag_days": 29,
+          "latest": "0.9.0",
+          "status": "released"
+        },
+        "56": {
+          "first": "0.10.0",
+          "first_published": "2026-12-03",
+          "lag_days": 9,
+          "latest": "0.10.0",
+          "status": "released"
+        }
+      },
+      "name": "DuckLake",
+      "target": {
+        "source": "crates.io",
+        "status": "released",
+        "version": "0.10.0"
+      },
+      "upstream": {
+        "branch": "main",
+        "commit": "40576b79796b397a6d37742799c6f77783cc0990",
+        "commit_date": "2026-12-16",
+        "datafusion": {
+          "manifest": "Cargo.toml",
+          "req": "56",
+          "source": "registry",
+          "table": "dependencies"
+        },
+        "datafusion_majors": [
+          56
+        ],
+        "repo": "datafusion-contrib/datafusion-ducklake"
+      }
+    },
+    "hudi": {
+      "crate": "hudi-datafusion",
+      "in_build": false,
+      "latest_release": {
+        "datafusion_majors": [
+          55
+        ],
+        "datafusion_req": "^55.2",
+        "datafusion_via": "datafusion",
+        "published": "2026-12-15",
+        "version": "0.7.0"
+      },
+      "majors": {
+        "47": {
+          "status": "skipped"
+        },
+        "48": {
+          "status": "skipped"
+        },
+        "49": {
+          "status": "skipped"
+        },
+        "50": {
+          "status": "skipped"
+        },
+        "51": {
+          "status": "skipped"
+        },
+        "52": {
+          "status": "skipped"
+        },
+        "53": {
+          "status": "skipped"
+        },
+        "54": {
+          "first": "0.5.0",
+          "first_published": "2026-09-10",
+          "lag_days": 94,
+          "latest": "0.5.0",
+          "status": "released"
+        },
+        "55": {
+          "first": "0.6.0",
+          "first_published": "2026-11-03",
+          "lag_days": 77,
+          "latest": "0.7.0",
+          "status": "released"
+        },
+        "56": {
+          "status": "none"
+        }
+      },
+      "name": "Apache Hudi",
+      "target": {
+        "reason": "latest release 0.7.0 is on DataFusion 55; main requires 55.2 (DataFusion 55)",
+        "status": "unsupported"
+      },
+      "upstream": {
+        "branch": "main",
+        "commit": "859535fda08357524668344e60fc1c37a10adc4f",
+        "commit_date": "2026-12-16",
+        "datafusion": {
+          "manifest": "Cargo.toml",
+          "req": "55.2",
+          "source": "registry",
+          "table": "workspace.dependencies"
+        },
+        "datafusion_majors": [
+          55
+        ],
+        "repo": "apache/hudi-rs"
+      }
+    },
+    "iceberg": {
+      "crate": "iceberg-datafusion",
+      "in_build": true,
+      "latest_release": {
+        "datafusion_majors": [
+          54
+        ],
+        "datafusion_req": "^54",
+        "datafusion_via": "datafusion",
+        "published": "2026-11-03",
+        "version": "0.11.0"
+      },
+      "majors": {
+        "47": {
+          "first": "0.5.1",
+          "first_published": "2025-06-05",
+          "lag_days": 46,
+          "latest": "0.6.0",
+          "status": "released"
+        },
+        "48": {
+          "first": "0.7.0",
+          "first_published": "2025-10-10",
+          "lag_days": 121,
+          "latest": "0.7.0",
+          "status": "released"
+        },
+        "49": {
+          "status": "skipped"
+        },
+        "50": {
+          "status": "skipped"
+        },
+        "51": {
+          "first": "0.8.0",
+          "first_published": "2026-01-19",
+          "lag_days": 61,
+          "latest": "0.8.0",
+          "status": "released"
+        },
+        "52": {
+          "first": "0.9.0",
+          "first_published": "2026-03-19",
+          "lag_days": 66,
+          "latest": "0.9.1",
+          "status": "released"
+        },
+        "53": {
+          "first": "0.10.0",
+          "first_published": "2026-07-21",
+          "lag_days": 120,
+          "latest": "0.10.1",
+          "status": "released"
+        },
+        "54": {
+          "first": "0.11.0",
+          "first_published": "2026-11-03",
+          "lag_days": 148,
+          "latest": "0.11.0",
+          "status": "released"
+        },
+        "55": {
+          "status": "none"
+        },
+        "56": {
+          "status": "none"
+        }
+      },
+      "name": "Apache Iceberg",
+      "target": {
+        "repository": "https://github.com/apache/datafusion-iceberg",
+        "rev": "23c3179a5e795f62cb52f0c2573001f401f73da7",
+        "source": "git",
+        "status": "preview"
+      },
+      "upstream": {
+        "branch": "main",
+        "commit": "23c3179a5e795f62cb52f0c2573001f401f73da7",
+        "commit_date": "2026-12-15",
+        "datafusion": {
+          "manifest": "Cargo.toml",
+          "req": "56.0.0",
+          "source": "registry",
+          "table": "workspace.dependencies"
+        },
+        "datafusion_majors": [
+          56
+        ],
+        "repo": "apache/datafusion-iceberg"
+      }
+    },
+    "lance": {
+      "crate": "lance-datafusion",
+      "in_build": false,
+      "latest_release": {
+        "datafusion_majors": [
+          55
+        ],
+        "datafusion_req": "^55.0.0",
+        "datafusion_via": "datafusion",
+        "published": "2026-11-30",
+        "version": "15.0.0"
+      },
+      "majors": {
+        "47": {
+          "first": "0.29.0",
+          "first_published": "2025-06-04",
+          "lag_days": 45,
+          "latest": "0.30.0",
+          "status": "released"
+        },
+        "48": {
+          "first": "0.31.0",
+          "first_published": "2025-07-03",
+          "lag_days": 22,
+          "latest": "0.35.0",
+          "status": "released"
+        },
+        "49": {
+          "first": "0.36.0",
+          "first_published": "2025-09-12",
+          "lag_days": 47,
+          "latest": "0.38.0",
+          "status": "released"
+        },
+        "50": {
+          "first": "0.38.1",
+          "first_published": "2025-10-06",
+          "lag_days": 20,
+          "latest": "1.0.4",
+          "status": "released"
+        },
+        "51": {
+          "first": "2.0.0",
+          "first_published": "2026-02-05",
+          "lag_days": 78,
+          "latest": "2.0.1",
+          "status": "released"
+        },
+        "52": {
+          "first": "3.0.0",
+          "first_published": "2026-03-13",
+          "lag_days": 60,
+          "latest": "4.0.2",
+          "status": "released"
+        },
+        "53": {
+          "first": "6.0.0",
+          "first_published": "2026-05-11",
+          "lag_days": 49,
+          "latest": "8.0.1",
+          "status": "released"
+        },
+        "54": {
+          "first": "9.0.0",
+          "first_published": "2026-07-24",
+          "lag_days": 46,
+          "latest": "14.0.3",
+          "status": "released"
+        },
+        "55": {
+          "first": "15.0.0",
+          "first_published": "2026-11-30",
+          "lag_days": 104,
+          "latest": "15.0.0",
+          "status": "released"
+        },
+        "56": {
+          "status": "none"
+        }
+      },
+      "name": "Lance",
+      "target": {
+        "reason": "latest release 15.0.0 is on DataFusion 55; main requires 55.0.0 (DataFusion 55)",
+        "status": "unsupported"
+      },
+      "upstream": {
+        "branch": "main",
+        "commit": "9686996f71419970dfd3702da368cff76eb6f40b",
+        "commit_date": "2026-12-17",
+        "datafusion": {
+          "manifest": "Cargo.toml",
+          "req": "55.0.0",
+          "source": "registry",
+          "table": "workspace.dependencies"
+        },
+        "datafusion_majors": [
+          55
+        ],
+        "repo": "lance-format/lance"
+      }
+    },
+    "paimon": {
+      "crate": "paimon-datafusion",
+      "in_build": false,
+      "latest_release": {
+        "datafusion_majors": [
+          55
+        ],
+        "datafusion_req": "^55.2.0",
+        "datafusion_via": "datafusion",
+        "published": "2026-11-13",
+        "version": "0.5.0"
+      },
+      "majors": {
+        "47": {
+          "status": "before-first-release"
+        },
+        "48": {
+          "status": "before-first-release"
+        },
+        "49": {
+          "status": "before-first-release"
+        },
+        "50": {
+          "status": "before-first-release"
+        },
+        "51": {
+          "status": "before-first-release"
+        },
+        "52": {
+          "status": "before-first-release"
+        },
+        "53": {
+          "first": "0.1.0",
+          "first_published": "2026-04-29",
+          "lag_days": 37,
+          "latest": "0.2.0",
+          "status": "released"
+        },
+        "54": {
+          "first": "0.3.0",
+          "first_published": "2026-07-27",
+          "lag_days": 49,
+          "latest": "0.4.0",
+          "status": "released"
+        },
+        "55": {
+          "first": "0.5.0",
+          "first_published": "2026-11-13",
+          "lag_days": 87,
+          "latest": "0.5.0",
+          "status": "released"
+        },
+        "56": {
+          "status": "none"
+        }
+      },
+      "name": "Apache Paimon",
+      "target": {
+        "reason": "latest release 0.5.0 is on DataFusion 55; main requires 55.2.0 (DataFusion 55)",
+        "status": "unsupported"
+      },
+      "upstream": {
+        "branch": "main",
+        "commit": "6e18ccedf77f0e9cff9cc8a794ed72481d253e3e",
+        "commit_date": "2026-12-16",
+        "datafusion": {
+          "manifest": "Cargo.toml",
+          "req": "55.2.0",
+          "source": "registry",
+          "table": "workspace.dependencies"
+        },
+        "datafusion_majors": [
+          55
+        ],
+        "repo": "apache/paimon-rust"
+      }
+    },
+    "table-providers": {
+      "crate": "datafusion-table-providers",
+      "in_build": false,
+      "latest_release": {
+        "datafusion_majors": [
+          56
+        ],
+        "datafusion_req": "^56.0",
+        "datafusion_via": "datafusion",
+        "published": "2026-12-08",
+        "version": "0.16.0"
+      },
+      "majors": {
+        "47": {
+          "first": "0.5.0",
+          "first_published": "2025-06-05",
+          "lag_days": 46,
+          "latest": "0.5.0",
+          "status": "released"
+        },
+        "48": {
+          "first": "0.6.0",
+          "first_published": "2025-06-23",
+          "lag_days": 12,
+          "latest": "0.6.3",
+          "status": "released"
+        },
+        "49": {
+          "first": "0.7.0",
+          "first_published": "2025-08-04",
+          "lag_days": 8,
+          "latest": "0.7.0",
+          "status": "released"
+        },
+        "50": {
+          "first": "0.8.0",
+          "first_published": "2025-09-19",
+          "lag_days": 3,
+          "latest": "0.8.2",
+          "status": "released"
+        },
+        "51": {
+          "first": "0.9.0",
+          "first_published": "2025-12-04",
+          "lag_days": 15,
+          "latest": "0.9.3",
+          "status": "released"
+        },
+        "52": {
+          "first": "0.10.0",
+          "first_published": "2026-02-26",
+          "lag_days": 45,
+          "latest": "0.10.1",
+          "status": "released"
+        },
+        "53": {
+          "first": "0.11.0",
+          "first_published": "2026-04-19",
+          "lag_days": 27,
+          "latest": "0.11.2",
+          "status": "released"
+        },
+        "54": {
+          "first": "0.12.0",
+          "first_published": "2026-07-05",
+          "lag_days": 27,
+          "latest": "0.13.1",
+          "status": "released"
+        },
+        "55": {
+          "first": "0.14.0",
+          "first_published": "2026-10-14",
+          "lag_days": 57,
+          "latest": "0.15.1",
+          "status": "released"
+        },
+        "56": {
+          "first": "0.16.0",
+          "first_published": "2026-12-08",
+          "lag_days": 14,
+          "latest": "0.16.0",
+          "status": "released"
+        }
+      },
+      "name": "datafusion-table-providers",
+      "target": {
+        "source": "crates.io",
+        "status": "released",
+        "version": "0.16.0"
+      },
+      "upstream": {
+        "branch": "main",
+        "commit": "12050878f24e0d6b6398dc0e302219e08ff3f171",
+        "commit_date": "2026-12-16",
+        "datafusion": {
+          "manifest": "Cargo.toml",
+          "req": "56.0",
+          "source": "registry",
+          "table": "workspace.dependencies"
+        },
+        "datafusion_majors": [
+          56
+        ],
+        "repo": "datafusion-contrib/datafusion-table-providers"
+      }
+    }
+  },
+  "release_line": "edge",
+  "schema_version": 1,
+  "summary": {
+    "in_build": {
+      "delta": "preview",
+      "ducklake": "released",
+      "iceberg": "preview"
+    },
+    "newest_common_major_released": 53,
+    "newest_common_major_with_preview": 56,
+    "target_major": 56
+  }
+}

@@ -422,13 +422,22 @@ extensions are per version; that release candidates are not on crates.io; GlareD
 
 ## 13. Open questions
 
-1. Is a pinned upstream git revision acceptable as a "preview" state (section 8, item 2)?
-   Without it the newest line will usually lack Iceberg.
-2. Two release lines (`full` and `edge`), or one?
-3. First set of integrations: Delta, Iceberg, DuckLake, as proposed, or all six from the start?
-4. Base on `datafusion-cli` as a library?
+All seven were decided by the user. Phase 1 was approved on 2026-12-17.
+
+1. ~~Is a pinned upstream git revision acceptable as a "preview" state (section 8, item 2)?~~
+   **Decided 2026-12-17: yes.** A preview integration is pinned to an exact upstream commit.
+   The matrix records the revision and keeps preview apart from published releases. No forks,
+   no Cargo `[patch]`.
+2. ~~Two release lines (`full` and `edge`), or one?~~ **Decided 2026-12-17: the `edge` line
+   only for now**, tracking the latest DataFusion release. The newest common supported major
+   in the matrix is for information only.
+3. ~~First set of integrations?~~ **Decided 2026-12-17: Delta Lake, Iceberg and DuckLake.**
+   Other crates may be tracked in the matrix without being added to the build.
+4. ~~Base on `datafusion-cli` as a library?~~ **Decided 2026-12-17: yes**, for the Phase 2
+   CLI.
 5. ~~Repository name.~~ **Decided 2026-12-16: `lakebox`** (section 11).
-6. For Phase 3: API key, OAuth token or workload identity federation?
+6. ~~For Phase 3: API key, OAuth token or workload identity federation?~~ **Decided
+   2026-12-17: postponed to Phase 3.** No credentials are provisioned before then.
 7. ~~Move a prototype of the FFI extension loader forward to right after Phase 2?~~
    **Decided 2026-12-16: yes.** The prototype comes right after Phase 2 (section 14). It was
    listed under "Later" in the brief, but it is the shortest path to FFI PRs (section 10,

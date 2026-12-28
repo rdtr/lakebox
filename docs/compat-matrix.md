@@ -20,8 +20,8 @@ limitations under the License.
 
 Which DataFusion major each integration supports, from crates.io and from the integration's upstream branch. Updated daily by `.github/workflows/detect.yml`.
 
-- Latest DataFusion: **56.0.0** (2026-11-24). Target major for the `edge` line: **56**.
-- DataFusion 56.0.0 depends on `arrow ^60.1.0`, `object_store ^0.14.2`, `parquet ^60.1.0`, `sqlparser ^0.63.0`.
+- Latest DataFusion: **56.1.0** (2026-12-28). Target major for the `edge` line: **56**.
+- DataFusion 56.1.0 depends on `arrow ^60.1.0`, `object_store ^0.14.2`, `parquet ^60.1.0`, `sqlparser ^0.63.0`.
 - Newest major on which every integration in the build has a release: 53 (for information).
 - The same, counting preview builds from an upstream branch: 56.
 

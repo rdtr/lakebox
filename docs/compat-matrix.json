@@ -6,8 +6,8 @@
       "parquet": "^60.1.0",
       "sqlparser": "^0.63.0"
     },
-    "latest": "56.0.0",
-    "latest_published": "2026-11-24",
+    "latest": "56.1.0",
+    "latest_published": "2026-12-28",
     "majors": {
       "47": {
         "first": "47.0.0",
@@ -57,7 +57,7 @@
       "56": {
         "first": "56.0.0",
         "first_published": "2026-11-24",
-        "latest": "56.0.0"
+        "latest": "56.1.0"
       }
     },
     "target_major": 56

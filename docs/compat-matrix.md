@@ -37,7 +37,7 @@ A preview commit stays the same until the branch changes its DataFusion requirem
 
 | Integration | Crate | On the target major | Latest release | Upstream branch |
 |---|---|---|---|---|
-| Delta Lake | [`deltalake-core`](https://crates.io/crates/deltalake-core) | preview (git): [`b95c07578cd8`](https://github.com/delta-io/delta-rs/commit/b95c07578cd8cb0f1fe071c4e9df9d41774c8c88) | 1.1.5 (2026-11-27): `datafusion ^55` | [delta-io/delta-rs](https://github.com/delta-io/delta-rs) `main` at [`b95c07578cd8`](https://github.com/delta-io/delta-rs/commit/b95c07578cd8cb0f1fe071c4e9df9d41774c8c88) (2026-12-16): `56.0` |
+| Delta Lake | [`deltalake-core`](https://crates.io/crates/deltalake-core) | released: 2.0.0 | 2.0.0 (2026-12-31): `datafusion ^56.0` | [delta-io/delta-rs](https://github.com/delta-io/delta-rs) `main` at [`b95c07578cd8`](https://github.com/delta-io/delta-rs/commit/b95c07578cd8cb0f1fe071c4e9df9d41774c8c88) (2026-12-16): `56.0` |
 | DuckLake | [`datafusion-ducklake`](https://crates.io/crates/datafusion-ducklake) | released: 0.10.0 | 0.10.0 (2026-12-03): `datafusion ^56` | [datafusion-contrib/datafusion-ducklake](https://github.com/datafusion-contrib/datafusion-ducklake) `main` at [`40576b79796b`](https://github.com/datafusion-contrib/datafusion-ducklake/commit/40576b79796b397a6d37742799c6f77783cc0990) (2026-12-16): `56` |
 | Apache Iceberg | [`iceberg-datafusion`](https://crates.io/crates/iceberg-datafusion) | preview (git): [`23c3179a5e79`](https://github.com/apache/datafusion-iceberg/commit/23c3179a5e795f62cb52f0c2573001f401f73da7) | 0.11.0 (2026-11-03): `datafusion ^54` | [apache/datafusion-iceberg](https://github.com/apache/datafusion-iceberg) `main` at [`23c3179a5e79`](https://github.com/apache/datafusion-iceberg/commit/23c3179a5e795f62cb52f0c2573001f401f73da7) (2026-12-15): `56.0.0` |
 
@@ -57,7 +57,7 @@ Days from the first DataFusion release of a major to the first crate release tha
 | Crate | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DataFusion released | 2025-04-20 | 2025-06-11 | 2025-07-27 | 2025-09-16 | 2025-11-19 | 2026-01-12 | 2026-03-23 | 2026-06-08 | 2026-08-18 | 2026-11-24 |
-| `deltalake-core` | 11 d (0.26.0) | 31 d (0.27.0) | 31 d (0.28.0) | 24 d (0.29.0) | 42 d (0.30.0) | 37 d (0.31.0) | 36 d (0.32.1) | skipped | 34 d (1.0.0) | not yet |
+| `deltalake-core` | 11 d (0.26.0) | 31 d (0.27.0) | 31 d (0.28.0) | 24 d (0.29.0) | 42 d (0.30.0) | 37 d (0.31.0) | 36 d (0.32.1) | skipped | 34 d (1.0.0) | 37 d (2.0.0) |
 | `datafusion-ducklake` | – | – | – | 38 d (0.0.1) | 86 d (0.0.6) | 58 d (0.1.0) | 30 d (0.2.0) | 30 d (0.4.0) | 29 d (0.8.0) | 9 d (0.10.0) |
 | `iceberg-datafusion` | 46 d (0.5.1) | 121 d (0.7.0) | skipped | skipped | 61 d (0.8.0) | 66 d (0.9.0) | 120 d (0.10.0) | 148 d (0.11.0) | not yet | not yet |
 | `hudi-datafusion` | skipped | skipped | skipped | skipped | skipped | skipped | skipped | 94 d (0.5.0) | 77 d (0.6.0) | not yet |

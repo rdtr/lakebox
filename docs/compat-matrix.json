@@ -68,12 +68,12 @@
       "in_build": true,
       "latest_release": {
         "datafusion_majors": [
-          55
+          56
         ],
-        "datafusion_req": "^55",
+        "datafusion_req": "^56.0",
         "datafusion_via": "datafusion",
-        "published": "2026-11-27",
-        "version": "1.1.5"
+        "published": "2026-12-31",
+        "version": "2.0.0"
       },
       "majors": {
         "47": {
@@ -136,15 +136,18 @@
           "status": "released"
         },
         "56": {
-          "status": "none"
+          "first": "2.0.0",
+          "first_published": "2026-12-31",
+          "lag_days": 37,
+          "latest": "2.0.0",
+          "status": "released"
         }
       },
       "name": "Delta Lake",
       "target": {
-        "repository": "https://github.com/delta-io/delta-rs",
-        "rev": "b95c07578cd8cb0f1fe071c4e9df9d41774c8c88",
-        "source": "git",
-        "status": "preview"
+        "source": "crates.io",
+        "status": "released",
+        "version": "2.0.0"
       },
       "upstream": {
         "branch": "main",
@@ -709,7 +712,7 @@
   "schema_version": 1,
   "summary": {
     "in_build": {
-      "delta": "preview",
+      "delta": "released",
       "ducklake": "released",
       "iceberg": "preview"
     },
